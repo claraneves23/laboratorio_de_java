@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+C:\Users\maria\Desktop\fatec\5° Ciclo ADS\Laboratório de Java\lab_java\.metadata\.plugins\org.eclipse.jdt.core
+3396554304.index
+1470396153.index
+1865797976.index
+1926179109.index
+3955652767.index
